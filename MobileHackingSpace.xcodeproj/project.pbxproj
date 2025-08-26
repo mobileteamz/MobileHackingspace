@@ -1,0 +1,601 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DBF5A0912E5DF60E008BE675 /* MobileHackingSpaceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF5A0902E5DF60E008BE675 /* MobileHackingSpaceApp.swift */; };
+		DBF5A0932E5DF60E008BE675 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF5A0922E5DF60E008BE675 /* ContentView.swift */; };
+		DBF5A0952E5DF60F008BE675 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DBF5A0942E5DF60F008BE675 /* Assets.xcassets */; };
+		DBF5A0982E5DF60F008BE675 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DBF5A0972E5DF60F008BE675 /* Preview Assets.xcassets */; };
+		DBF5A0A22E5DF610008BE675 /* MobileHackingSpaceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF5A0A12E5DF610008BE675 /* MobileHackingSpaceTests.swift */; };
+		DBF5A0AC2E5DF610008BE675 /* MobileHackingSpaceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF5A0AB2E5DF610008BE675 /* MobileHackingSpaceUITests.swift */; };
+		DBF5A0AE2E5DF610008BE675 /* MobileHackingSpaceUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF5A0AD2E5DF610008BE675 /* MobileHackingSpaceUITestsLaunchTests.swift */; };
+		DBF5A0BB2E5DF989008BE675 /* Guest.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF5A0BA2E5DF989008BE675 /* Guest.swift */; };
+		DBF5A0BD2E5DF9A2008BE675 /* GuestService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF5A0BC2E5DF9A2008BE675 /* GuestService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DBF5A09E2E5DF610008BE675 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DBF5A0852E5DF60E008BE675 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DBF5A08C2E5DF60E008BE675;
+			remoteInfo = MobileHackingSpace;
+		};
+		DBF5A0A82E5DF610008BE675 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DBF5A0852E5DF60E008BE675 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DBF5A08C2E5DF60E008BE675;
+			remoteInfo = MobileHackingSpace;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DBF5A08D2E5DF60E008BE675 /* MobileHackingSpace.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MobileHackingSpace.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBF5A0902E5DF60E008BE675 /* MobileHackingSpaceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileHackingSpaceApp.swift; sourceTree = "<group>"; };
+		DBF5A0922E5DF60E008BE675 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DBF5A0942E5DF60F008BE675 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DBF5A0972E5DF60F008BE675 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		DBF5A09D2E5DF610008BE675 /* MobileHackingSpaceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MobileHackingSpaceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBF5A0A12E5DF610008BE675 /* MobileHackingSpaceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileHackingSpaceTests.swift; sourceTree = "<group>"; };
+		DBF5A0A72E5DF610008BE675 /* MobileHackingSpaceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MobileHackingSpaceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBF5A0AB2E5DF610008BE675 /* MobileHackingSpaceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileHackingSpaceUITests.swift; sourceTree = "<group>"; };
+		DBF5A0AD2E5DF610008BE675 /* MobileHackingSpaceUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileHackingSpaceUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		DBF5A0BA2E5DF989008BE675 /* Guest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Guest.swift; sourceTree = "<group>"; };
+		DBF5A0BC2E5DF9A2008BE675 /* GuestService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuestService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DBF5A08A2E5DF60E008BE675 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF5A09A2E5DF610008BE675 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF5A0A42E5DF610008BE675 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DBF5A0842E5DF60E008BE675 = {
+			isa = PBXGroup;
+			children = (
+				DBF5A08F2E5DF60E008BE675 /* MobileHackingSpace */,
+				DBF5A0A02E5DF610008BE675 /* MobileHackingSpaceTests */,
+				DBF5A0AA2E5DF610008BE675 /* MobileHackingSpaceUITests */,
+				DBF5A08E2E5DF60E008BE675 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DBF5A08E2E5DF60E008BE675 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DBF5A08D2E5DF60E008BE675 /* MobileHackingSpace.app */,
+				DBF5A09D2E5DF610008BE675 /* MobileHackingSpaceTests.xctest */,
+				DBF5A0A72E5DF610008BE675 /* MobileHackingSpaceUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DBF5A08F2E5DF60E008BE675 /* MobileHackingSpace */ = {
+			isa = PBXGroup;
+			children = (
+				DBF5A0902E5DF60E008BE675 /* MobileHackingSpaceApp.swift */,
+				DBF5A0922E5DF60E008BE675 /* ContentView.swift */,
+				DBF5A0BA2E5DF989008BE675 /* Guest.swift */,
+				DBF5A0BC2E5DF9A2008BE675 /* GuestService.swift */,
+				DBF5A0942E5DF60F008BE675 /* Assets.xcassets */,
+				DBF5A0962E5DF60F008BE675 /* Preview Content */,
+			);
+			path = MobileHackingSpace;
+			sourceTree = "<group>";
+		};
+		DBF5A0962E5DF60F008BE675 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				DBF5A0972E5DF60F008BE675 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		DBF5A0A02E5DF610008BE675 /* MobileHackingSpaceTests */ = {
+			isa = PBXGroup;
+			children = (
+				DBF5A0A12E5DF610008BE675 /* MobileHackingSpaceTests.swift */,
+			);
+			path = MobileHackingSpaceTests;
+			sourceTree = "<group>";
+		};
+		DBF5A0AA2E5DF610008BE675 /* MobileHackingSpaceUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DBF5A0AB2E5DF610008BE675 /* MobileHackingSpaceUITests.swift */,
+				DBF5A0AD2E5DF610008BE675 /* MobileHackingSpaceUITestsLaunchTests.swift */,
+			);
+			path = MobileHackingSpaceUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DBF5A08C2E5DF60E008BE675 /* MobileHackingSpace */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBF5A0B12E5DF610008BE675 /* Build configuration list for PBXNativeTarget "MobileHackingSpace" */;
+			buildPhases = (
+				DBF5A0892E5DF60E008BE675 /* Sources */,
+				DBF5A08A2E5DF60E008BE675 /* Frameworks */,
+				DBF5A08B2E5DF60E008BE675 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MobileHackingSpace;
+			productName = MobileHackingSpace;
+			productReference = DBF5A08D2E5DF60E008BE675 /* MobileHackingSpace.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DBF5A09C2E5DF610008BE675 /* MobileHackingSpaceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBF5A0B42E5DF610008BE675 /* Build configuration list for PBXNativeTarget "MobileHackingSpaceTests" */;
+			buildPhases = (
+				DBF5A0992E5DF610008BE675 /* Sources */,
+				DBF5A09A2E5DF610008BE675 /* Frameworks */,
+				DBF5A09B2E5DF610008BE675 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DBF5A09F2E5DF610008BE675 /* PBXTargetDependency */,
+			);
+			name = MobileHackingSpaceTests;
+			productName = MobileHackingSpaceTests;
+			productReference = DBF5A09D2E5DF610008BE675 /* MobileHackingSpaceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DBF5A0A62E5DF610008BE675 /* MobileHackingSpaceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBF5A0B72E5DF610008BE675 /* Build configuration list for PBXNativeTarget "MobileHackingSpaceUITests" */;
+			buildPhases = (
+				DBF5A0A32E5DF610008BE675 /* Sources */,
+				DBF5A0A42E5DF610008BE675 /* Frameworks */,
+				DBF5A0A52E5DF610008BE675 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DBF5A0A92E5DF610008BE675 /* PBXTargetDependency */,
+			);
+			name = MobileHackingSpaceUITests;
+			productName = MobileHackingSpaceUITests;
+			productReference = DBF5A0A72E5DF610008BE675 /* MobileHackingSpaceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DBF5A0852E5DF60E008BE675 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1510;
+				LastUpgradeCheck = 1510;
+				TargetAttributes = {
+					DBF5A08C2E5DF60E008BE675 = {
+						CreatedOnToolsVersion = 15.1;
+					};
+					DBF5A09C2E5DF610008BE675 = {
+						CreatedOnToolsVersion = 15.1;
+						TestTargetID = DBF5A08C2E5DF60E008BE675;
+					};
+					DBF5A0A62E5DF610008BE675 = {
+						CreatedOnToolsVersion = 15.1;
+						TestTargetID = DBF5A08C2E5DF60E008BE675;
+					};
+				};
+			};
+			buildConfigurationList = DBF5A0882E5DF60E008BE675 /* Build configuration list for PBXProject "MobileHackingSpace" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DBF5A0842E5DF60E008BE675;
+			productRefGroup = DBF5A08E2E5DF60E008BE675 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DBF5A08C2E5DF60E008BE675 /* MobileHackingSpace */,
+				DBF5A09C2E5DF610008BE675 /* MobileHackingSpaceTests */,
+				DBF5A0A62E5DF610008BE675 /* MobileHackingSpaceUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DBF5A08B2E5DF60E008BE675 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBF5A0982E5DF60F008BE675 /* Preview Assets.xcassets in Resources */,
+				DBF5A0952E5DF60F008BE675 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF5A09B2E5DF610008BE675 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF5A0A52E5DF610008BE675 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DBF5A0892E5DF60E008BE675 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBF5A0BB2E5DF989008BE675 /* Guest.swift in Sources */,
+				DBF5A0932E5DF60E008BE675 /* ContentView.swift in Sources */,
+				DBF5A0BD2E5DF9A2008BE675 /* GuestService.swift in Sources */,
+				DBF5A0912E5DF60E008BE675 /* MobileHackingSpaceApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF5A0992E5DF610008BE675 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBF5A0A22E5DF610008BE675 /* MobileHackingSpaceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF5A0A32E5DF610008BE675 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBF5A0AC2E5DF610008BE675 /* MobileHackingSpaceUITests.swift in Sources */,
+				DBF5A0AE2E5DF610008BE675 /* MobileHackingSpaceUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DBF5A09F2E5DF610008BE675 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DBF5A08C2E5DF60E008BE675 /* MobileHackingSpace */;
+			targetProxy = DBF5A09E2E5DF610008BE675 /* PBXContainerItemProxy */;
+		};
+		DBF5A0A92E5DF610008BE675 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DBF5A08C2E5DF60E008BE675 /* MobileHackingSpace */;
+			targetProxy = DBF5A0A82E5DF610008BE675 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DBF5A0AF2E5DF610008BE675 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DBF5A0B02E5DF610008BE675 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DBF5A0B22E5DF610008BE675 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MobileHackingSpace/Preview Content\"";
+				DEVELOPMENT_TEAM = EQ578GLNP5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = landhsoft.MobileHackingSpace;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DBF5A0B32E5DF610008BE675 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MobileHackingSpace/Preview Content\"";
+				DEVELOPMENT_TEAM = EQ578GLNP5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = landhsoft.MobileHackingSpace;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DBF5A0B52E5DF610008BE675 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = EQ578GLNP5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = landhsoft.MobileHackingSpaceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MobileHackingSpace.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MobileHackingSpace";
+			};
+			name = Debug;
+		};
+		DBF5A0B62E5DF610008BE675 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = EQ578GLNP5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = landhsoft.MobileHackingSpaceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MobileHackingSpace.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MobileHackingSpace";
+			};
+			name = Release;
+		};
+		DBF5A0B82E5DF610008BE675 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = EQ578GLNP5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = landhsoft.MobileHackingSpaceUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MobileHackingSpace;
+			};
+			name = Debug;
+		};
+		DBF5A0B92E5DF610008BE675 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = EQ578GLNP5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = landhsoft.MobileHackingSpaceUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MobileHackingSpace;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DBF5A0882E5DF60E008BE675 /* Build configuration list for PBXProject "MobileHackingSpace" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBF5A0AF2E5DF610008BE675 /* Debug */,
+				DBF5A0B02E5DF610008BE675 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DBF5A0B12E5DF610008BE675 /* Build configuration list for PBXNativeTarget "MobileHackingSpace" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBF5A0B22E5DF610008BE675 /* Debug */,
+				DBF5A0B32E5DF610008BE675 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DBF5A0B42E5DF610008BE675 /* Build configuration list for PBXNativeTarget "MobileHackingSpaceTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBF5A0B52E5DF610008BE675 /* Debug */,
+				DBF5A0B62E5DF610008BE675 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DBF5A0B72E5DF610008BE675 /* Build configuration list for PBXNativeTarget "MobileHackingSpaceUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBF5A0B82E5DF610008BE675 /* Debug */,
+				DBF5A0B92E5DF610008BE675 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DBF5A0852E5DF60E008BE675 /* Project object */;
+}
